@@ -32,4 +32,4 @@ int main() {
     f1.swim();
 
     return 0;
-}
+}// basic
